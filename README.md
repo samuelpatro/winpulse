@@ -45,7 +45,7 @@ Scans your Windows notebook for 15 categories of performance issues (thermals, m
 
 ```powershell
 # Clone and run
-git clone https://github.com/Samuell1/winpulse.git
+git clone https://github.com/samuelpatro/winpulse.git
 cd winpulse
 .\checkup.ps1
 ```
@@ -54,7 +54,7 @@ Or download just the script:
 
 ```powershell
 # One-liner (no install needed)
-irm https://raw.githubusercontent.com/Samuell1/winpulse/main/checkup.ps1 -OutFile checkup.ps1; .\checkup.ps1
+irm https://raw.githubusercontent.com/samuelpatro/winpulse/main/checkup.ps1 -OutFile checkup.ps1; .\checkup.ps1
 ```
 
 Or double click `checkup.cmd`.
